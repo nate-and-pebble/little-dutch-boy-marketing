@@ -2,7 +2,7 @@
 export default function Marquee({
   items,
   className = "",
-  separator = "✳",
+  separator = "•",
 }: {
   items: string[];
   className?: string;
